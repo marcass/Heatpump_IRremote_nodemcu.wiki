@@ -28,6 +28,9 @@ For flashing firmware:
 * GPIO15/GPIO0/GND -> ground
 * TX-> RX and TX -> RX
 
+cd into the esptool directory and run something like:
+sudo python esptool.py --port /dev/ttyUSB0  write_flash 0x00000 The_Path_To_The_NodeMCU_Firmware.bin
+
 For normal operation make sure GPIO0 is floating
 
 ### Flashing lua files
